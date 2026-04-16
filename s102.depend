@@ -1,0 +1,103 @@
+# depslib dependency file v1.0
+1733473540 source:z:\c++\s102 jeux video\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1736238813 source:z:\c++\s102 jeux video\s102\src\main.cpp
+	<vector>
+	"Image.h"
+	"Moteur.h"
+	"Personnage.h"
+	"Tuile.h"
+	"Dictionnaire.h"
+	"Objet.h"
+	"Niveau.h"
+
+1733473540 source:z:\c++\s102 jeux video\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1732633192 source:c:\users\mijjy\downloads\s102\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1732707402 source:c:\users\mijjy\downloads\s102\s102\src\main.cpp
+	<vector>
+	"Image.h"
+	"Moteur.h"
+	"Personnage.h"
+
+1732633192 source:c:\users\mijjy\downloads\s102\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1732708063 source:c:\users\mijjy\downloads\s102\s102\src\personnage.cpp
+	<SDL_image.h>
+	"Personnage.h"
+
+1733212161 source:c:\users\e105-jzh\downloads\s102\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1733216544 source:c:\users\e105-jzh\downloads\s102\s102\src\main.cpp
+	<vector>
+	"Image.h"
+	"Moteur.h"
+	"Personnage.h"
+
+1733212161 source:c:\users\e105-jzh\downloads\s102\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1733216387 source:c:\users\e105-jzh\downloads\s102\s102\src\personnage.cpp
+	<SDL_image.h>
+	"Personnage.h"
+
+1733480740 source:c:\users\wlkal\downloads\s102 avec le goat alexandre\s102 avec le goat alexandre\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1733482437 source:c:\users\wlkal\downloads\s102 avec le goat alexandre\s102 avec le goat alexandre\s102\src\main.cpp
+	<vector>
+	"Image.h"
+	"Moteur.h"
+	"Personnage.h"
+
+1733480740 source:c:\users\wlkal\downloads\s102 avec le goat alexandre\s102 avec le goat alexandre\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1733482444 source:c:\users\wlkal\downloads\s102 avec le goat alexandre\s102 avec le goat alexandre\s102\src\personnage.cpp
+	<SDL_image.h>
+	"Personnage.h"
+
+1734424950 source:z:\c++\s102 jeux video\s102\src\personnage.cpp
+	<SDL_image.h>
+	"Personnage.h"
+
+1736236688 source:z:\c++\s102 jeux video\s102\src\class.cpp
+	"class.h"
+	<fstream>
+	<iostream>
+	<stdexcept>
+
+1736238908 source:z:\c++\s102 jeux video\s102\src\tuile.cpp
+	"Tuile.h"
+
+1736238460 source:z:\c++\s102 jeux video\s102\src\niveau.cpp
+	<SDL_image.h>
+	<iostream>
+	"Niveau.h"
+
+1736238960 source:z:\c++\s102 jeux video\s102\src\objet.cpp
+
+1736238632 source:z:\c++\s102 jeux video\s102\src\dictionnaire.cpp
+	"Dictionnaire.h"
+	<fstream>
+	<iostream>
+	<stdexcept>
+
